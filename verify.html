@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://identitytoolkit.googleapis.com; base-uri 'none'; form-action 'none'">
+<title>E-Mail bestätigen – NQYD</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reset.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/nqyd-wordmark.png" alt="NQYD"></a>
+  <h1 id="h">E-Mail bestätigen</h1>
+  <div class="sub" id="sub">Wir bestätigen deine Adresse …</div>
+</div></header>
+<main>
+  <section class="card" id="state-loading"><p class="hint">Einen Moment bitte …</p></section>
+
+  <section class="card" id="state-done" hidden>
+    <h2>Fertig</h2>
+    <p class="name" id="donetitle">Deine E-Mail-Adresse ist bestätigt.</p>
+    <p class="hint" id="donetext"></p>
+    <a class="btn" href="nqyd://">NQYD öffnen</a>
+  </section>
+
+  <section class="card" id="state-error" hidden>
+    <h2>Das hat nicht geklappt</h2>
+    <p class="name" id="errtitle">Link ungültig</p>
+    <p class="hint" id="errtext"></p>
+    <p class="hint" id="errhelp"></p>
+  </section>
+</main>
+<footer>© 2026 NQYD · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></footer>
+<script src="verify.js"></script>
+</body>
+</html>
