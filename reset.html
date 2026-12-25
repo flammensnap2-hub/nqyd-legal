@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://identitytoolkit.googleapis.com; base-uri 'none'; form-action 'none'">
+<title>Passwort zurücksetzen – NQYD</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reset.css">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/nqyd-wordmark.png" alt="NQYD"></a>
+  <h1>Passwort zurücksetzen</h1>
+  <div class="sub" id="sub">Wir prüfen deinen Link …</div>
+</div></header>
+<main>
+  <section class="card" id="state-loading"><p class="hint">Einen Moment bitte …</p></section>
+
+  <section class="card" id="state-form" hidden>
+    <p class="hint">Neues Passwort für <b id="acc"></b></p>
+    <form id="f" novalidate>
+      <label for="p1">Neues Passwort</label>
+      <div class="field">
+        <input id="p1" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false" minlength="8">
+        <button type="button" class="eye" id="eye" aria-label="Passwort anzeigen">Anzeigen</button>
+      </div>
+      <div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="hint" id="strength">Mindestens 8 Zeichen</div>
+      <label for="p2">Passwort wiederholen</label>
+      <div class="field"><input id="p2" type="password" autocomplete="new-password" autocapitalize="none" spellcheck="false"></div>
+      <div class="err" id="err" role="alert" hidden></div>
+      <button class="btn big" id="go" type="submit" disabled>Passwort speichern</button>
+    </form>
+  </section>
+
+  <section class="card" id="state-done" hidden>
+    <h2>Fertig</h2>
+    <p class="name">Dein Passwort wurde geändert.</p>
+    <p class="hint">Melde dich jetzt in der NQYD-App mit dem neuen Passwort an. Auf anderen Geräten wirst du ggf. abgemeldet.</p>
+    <a class="btn" href="nqyd://">NQYD öffnen</a>
+  </section>
+
+  <section class="card" id="state-error" hidden>
+    <h2>Das hat nicht geklappt</h2>
+    <p class="name" id="errtitle">Link ungültig</p>
+    <p class="hint" id="errtext"></p>
+    <p class="hint">Fordere in der App unter „Passwort vergessen“ einen neuen Link an.</p>
+  </section>
+</main>
+<footer>© 2026 NQYD · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></footer>
+<script src="reset.js"></script>
+</body>
+</html>
